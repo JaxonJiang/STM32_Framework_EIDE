@@ -1,0 +1,322 @@
+STM32_Framework_EIDE/
+├── .eide/
+│   ├── eide.yml
+│   ├── env.ini
+│   └── files.options.yml
+├── .gitignore
+├── .vscode/
+│   └── launch.json
+├── AGENTS.md
+├── App/
+│   ├── app_control.c
+│   ├── app_control.h
+│   ├── app_demo.c
+│   ├── app_demo.h
+│   ├── app_tasks.c
+│   ├── app_tasks.h
+│   ├── app.c
+│   └── app.h
+├── BSP/
+│   ├── Board/
+│   │   ├── board_config.h
+│   │   ├── KEY/
+│   │   │   ├── bsp_key_filter.c
+│   │   │   ├── bsp_key_filter.h
+│   │   │   ├── bsp_key.c
+│   │   │   ├── bsp_key.h
+│   │   │   └── README.md
+│   │   ├── LED/
+│   │   │   ├── bsp_led.c
+│   │   │   ├── bsp_led.h
+│   │   │   └── README.md
+│   │   ├── README.md
+│   │   ├── Relay/
+│   │   │   └── README.md
+│   │   └── RS485/
+│   │       └── README.md
+│   ├── bsp.c
+│   ├── bsp.h
+│   └── Peripheral/
+│       ├── ADC/
+│       │   └── README.md
+│       ├── I2C/
+│       │   └── README.md
+│       ├── README.md
+│       ├── SPI/
+│       │   └── README.md
+│       ├── TIM/
+│       │   └── README.md
+│       └── UART/
+│           ├── bsp_uart.c
+│           ├── bsp_uart.h
+│           └── README.md
+├── CHANGELOG.md
+├── CMakeLists.txt
+├── CMakePresets.json
+├── Components/
+│   ├── Common/
+│   │   └── fw_types.h
+│   ├── CRC/
+│   │   ├── crc16_modbus.c
+│   │   └── crc16_modbus.h
+│   ├── README.md
+│   └── RingBuffer/
+│       ├── ring_buffer.c
+│       └── ring_buffer.h
+├── Config/
+│   ├── app_config.h
+│   ├── mcu_config.h
+│   ├── system_config.h
+│   └── version.h
+├── Core/
+│   ├── main.c
+│   ├── stm32f10x_conf.h
+│   ├── stm32f10x_it.c
+│   └── stm32f10x_it.h
+├── Devices/
+│   └── README.md
+├── Docs/
+│   ├── ARCHITECTURE.md
+│   ├── BOARD_PORTING.md
+│   ├── BUILD_REPORT.md
+│   ├── CODING_STANDARD.md
+│   ├── DIRECTORY_TREE.txt
+│   ├── MCU_TARGETS.md
+│   ├── MODULE_GUIDE.md
+│   ├── MULTI_MCU_REPORT.md
+│   ├── ROADMAP.md
+│   ├── SCHEDULER.md
+│   ├── TEST_PLAN.md
+│   └── TOOLCHAIN_GUIDE.md
+├── Platform/
+│   ├── CMSIS/
+│   │   ├── Core/
+│   │   │   └── Include/
+│   │   │       ├── cmsis_armcc.h
+│   │   │       ├── cmsis_compiler.h
+│   │   │       ├── cmsis_gcc.h
+│   │   │       ├── cmsis_version.h
+│   │   │       ├── core_cm3.h
+│   │   │       └── mpu_armv7.h
+│   │   ├── Device/
+│   │   │   ├── stm32f10x.h
+│   │   │   └── system_stm32f10x.h
+│   │   ├── LICENSE.txt
+│   │   └── official_blob_ids.json
+│   ├── Compiler/
+│   │   ├── compiler_port.h
+│   │   ├── retarget_ac5.c
+│   │   ├── retarget_gcc.c
+│   │   ├── stdio_port.c
+│   │   └── stdio_port.h
+│   ├── README.md
+│   ├── SPL/
+│   │   ├── inc/
+│   │   │   ├── misc.h
+│   │   │   ├── stm32f10x_adc.h
+│   │   │   ├── stm32f10x_bkp.h
+│   │   │   ├── stm32f10x_can.h
+│   │   │   ├── stm32f10x_cec.h
+│   │   │   ├── stm32f10x_crc.h
+│   │   │   ├── stm32f10x_dac.h
+│   │   │   ├── stm32f10x_dbgmcu.h
+│   │   │   ├── stm32f10x_dma.h
+│   │   │   ├── stm32f10x_exti.h
+│   │   │   ├── stm32f10x_flash.h
+│   │   │   ├── stm32f10x_fsmc.h
+│   │   │   ├── stm32f10x_gpio.h
+│   │   │   ├── stm32f10x_i2c.h
+│   │   │   ├── stm32f10x_iwdg.h
+│   │   │   ├── stm32f10x_pwr.h
+│   │   │   ├── stm32f10x_rcc.h
+│   │   │   ├── stm32f10x_rtc.h
+│   │   │   ├── stm32f10x_sdio.h
+│   │   │   ├── stm32f10x_spi.h
+│   │   │   ├── stm32f10x_tim.h
+│   │   │   ├── stm32f10x_usart.h
+│   │   │   └── stm32f10x_wwdg.h
+│   │   └── src/
+│   │       ├── misc.c
+│   │       ├── stm32f10x_adc.c
+│   │       ├── stm32f10x_bkp.c
+│   │       ├── stm32f10x_can.c
+│   │       ├── stm32f10x_cec.c
+│   │       ├── stm32f10x_crc.c
+│   │       ├── stm32f10x_dac.c
+│   │       ├── stm32f10x_dbgmcu.c
+│   │       ├── stm32f10x_dma.c
+│   │       ├── stm32f10x_exti.c
+│   │       ├── stm32f10x_flash.c
+│   │       ├── stm32f10x_fsmc.c
+│   │       ├── stm32f10x_gpio.c
+│   │       ├── stm32f10x_i2c.c
+│   │       ├── stm32f10x_iwdg.c
+│   │       ├── stm32f10x_pwr.c
+│   │       ├── stm32f10x_rcc.c
+│   │       ├── stm32f10x_rtc.c
+│   │       ├── stm32f10x_sdio.c
+│   │       ├── stm32f10x_spi.c
+│   │       ├── stm32f10x_tim.c
+│   │       ├── stm32f10x_usart.c
+│   │       └── stm32f10x_wwdg.c
+│   ├── Startup/
+│   │   ├── GCC/
+│   │   │   ├── README.md
+│   │   │   ├── startup_stm32f10x_cl.s
+│   │   │   ├── startup_stm32f10x_hd_vl.s
+│   │   │   ├── startup_stm32f10x_hd.s
+│   │   │   ├── startup_stm32f10x_ld_vl.s
+│   │   │   ├── startup_stm32f10x_ld.s
+│   │   │   ├── startup_stm32f10x_md_vl.s
+│   │   │   ├── startup_stm32f10x_md.s
+│   │   │   └── startup_stm32f10x_xl.s
+│   │   └── Keil/
+│   │       ├── README.md
+│   │       ├── startup_stm32f10x_cl.s
+│   │       ├── startup_stm32f10x_hd_vl.s
+│   │       ├── startup_stm32f10x_hd.s
+│   │       ├── startup_stm32f10x_ld_vl.s
+│   │       ├── startup_stm32f10x_ld.s
+│   │       ├── startup_stm32f10x_md_vl.s
+│   │       ├── startup_stm32f10x_md.s
+│   │       └── startup_stm32f10x_xl.s
+│   ├── STM32F103/
+│   │   ├── sys_time_port.c
+│   │   ├── sys_time_port.h
+│   │   ├── system_clock.c
+│   │   └── system_clock.h
+│   └── vendor_manifest.json
+├── Project/
+│   ├── EIDE/
+│   │   ├── build.mjs
+│   │   ├── eide_config.yml
+│   │   └── README.md
+│   ├── GCC/
+│   │   ├── arm_none_eabi.cmake
+│   │   ├── f100_hd_vl_256k24k_flash.ld
+│   │   ├── f100_hd_vl_384k32k_flash.ld
+│   │   ├── f100_hd_vl_512k32k_flash.ld
+│   │   ├── f100_ld_vl_16k4k_flash.ld
+│   │   ├── f100_ld_vl_32k4k_flash.ld
+│   │   ├── f100_md_vl_128k8k_flash.ld
+│   │   ├── f100_md_vl_64k8k_flash.ld
+│   │   ├── f101_hd_256k32k_flash.ld
+│   │   ├── f101_hd_384k48k_flash.ld
+│   │   ├── f101_hd_512k48k_flash.ld
+│   │   ├── f101_ld_16k4k_flash.ld
+│   │   ├── f101_ld_32k6k_flash.ld
+│   │   ├── f101_md_128k16k_flash.ld
+│   │   ├── f101_md_64k10k_flash.ld
+│   │   ├── f101_xl_1m80k_flash.ld
+│   │   ├── f101_xl_768k80k_flash.ld
+│   │   ├── f102_ld_16k4k_flash.ld
+│   │   ├── f102_ld_32k6k_flash.ld
+│   │   ├── f102_md_128k16k_flash.ld
+│   │   ├── f102_md_64k10k_flash.ld
+│   │   ├── f103_hd_256k48k_flash.ld
+│   │   ├── f103_hd_384k64k_flash.ld
+│   │   ├── f103_hd_512k64k_flash.ld
+│   │   ├── f103_ld_16k6k_flash.ld
+│   │   ├── f103_ld_32k10k_flash.ld
+│   │   ├── f103_md_128k20k_flash.ld
+│   │   ├── f103_md_64k20k_flash.ld
+│   │   ├── f103_xl_1m96k_flash.ld
+│   │   ├── f103_xl_768k96k_flash.ld
+│   │   ├── f103c8_flash.ld
+│   │   ├── f103rb_flash.ld
+│   │   ├── f103ze_flash.ld
+│   │   ├── f105_cl_128k64k_flash.ld
+│   │   ├── f105_cl_256k64k_flash.ld
+│   │   ├── f105_cl_64k64k_flash.ld
+│   │   ├── f107_cl_128k64k_flash.ld
+│   │   ├── f107_cl_256k64k_flash.ld
+│   │   ├── mcu_select.cmake
+│   │   ├── openocd.cfg
+│   │   ├── README.md
+│   │   └── stm32f103ze_flash.ld
+│   ├── Keil/
+│   │   ├── f100_hd_vl_256k24k.sct
+│   │   ├── f100_hd_vl_384k32k.sct
+│   │   ├── f100_hd_vl_512k32k.sct
+│   │   ├── f100_ld_vl_16k4k.sct
+│   │   ├── f100_ld_vl_32k4k.sct
+│   │   ├── f100_md_vl_128k8k.sct
+│   │   ├── f100_md_vl_64k8k.sct
+│   │   ├── f101_hd_256k32k.sct
+│   │   ├── f101_hd_384k48k.sct
+│   │   ├── f101_hd_512k48k.sct
+│   │   ├── f101_ld_16k4k.sct
+│   │   ├── f101_ld_32k6k.sct
+│   │   ├── f101_md_128k16k.sct
+│   │   ├── f101_md_64k10k.sct
+│   │   ├── f101_xl_1m80k.sct
+│   │   ├── f101_xl_768k80k.sct
+│   │   ├── f102_ld_16k4k.sct
+│   │   ├── f102_ld_32k6k.sct
+│   │   ├── f102_md_128k16k.sct
+│   │   ├── f102_md_64k10k.sct
+│   │   ├── f103_hd_256k48k.sct
+│   │   ├── f103_hd_384k64k.sct
+│   │   ├── f103_hd_512k64k.sct
+│   │   ├── f103_ld_16k6k.sct
+│   │   ├── f103_ld_32k10k.sct
+│   │   ├── f103_md_128k20k.sct
+│   │   ├── f103_md_64k20k.sct
+│   │   ├── f103_xl_1m96k.sct
+│   │   ├── f103_xl_768k96k.sct
+│   │   ├── f103c8.sct
+│   │   ├── f103rb.sct
+│   │   ├── f103ze.sct
+│   │   ├── f105_cl_128k64k.sct
+│   │   ├── f105_cl_256k64k.sct
+│   │   ├── f105_cl_64k64k.sct
+│   │   ├── f107_cl_128k64k.sct
+│   │   ├── f107_cl_256k64k.sct
+│   │   ├── README.md
+│   │   ├── stm32_framework.uvprojx
+│   │   └── stm32f103ze.sct
+│   ├── mcu_profiles.json
+│   └── sources.json
+├── README.md
+├── Services/
+│   ├── Console/
+│   │   ├── console_service.c
+│   │   └── console_service.h
+│   ├── Indicators/
+│   │   ├── indicator_service.c
+│   │   └── indicator_service.h
+│   └── Motion/
+│       └── README.md
+├── stm32_framework.code-workspace
+├── System/
+│   ├── scheduler.c
+│   ├── scheduler.h
+│   ├── sys_monitor.c
+│   ├── sys_monitor.h
+│   ├── sys_state.c
+│   ├── sys_state.h
+│   ├── sys_time.c
+│   ├── sys_time.h
+│   └── sys_types.h
+└── Tests/
+    ├── CMakeLists.txt
+    ├── Integration/
+    │   ├── README.md
+    │   └── test_app_flow.c
+    ├── README.md
+    ├── Support/
+    │   ├── fake_board.c
+    │   ├── fake_board.h
+    │   ├── fake_time_port.c
+    │   ├── fake_time.c
+    │   ├── fake_time.h
+    │   ├── README.md
+    │   └── test_check.h
+    └── Unit/
+        ├── README.md
+        ├── test_bsp_key.c
+        ├── test_crc16_modbus.c
+        ├── test_ring_buffer.c
+        ├── test_scheduler.c
+        ├── test_sys_state.c
+        └── test_sys_time.c

@@ -1,0 +1,872 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "firmware",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "toolchainFile": "${sourceDir}/Project/GCC/arm_none_eabi.cmake"
+    },
+    {
+      "name": "Debug",
+      "inherits": "firmware",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "Release",
+      "inherits": "firmware",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "HostTests",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/HostTests",
+      "cacheVariables": {
+        "FW_HOST_TESTS": "ON",
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "F103ZE_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103ZE"
+      }
+    },
+    {
+      "name": "F103ZE_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103ZE"
+      }
+    },
+    {
+      "name": "F103C8_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103C8"
+      }
+    },
+    {
+      "name": "F103C8_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103C8"
+      }
+    },
+    {
+      "name": "F103RB_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103RB"
+      }
+    },
+    {
+      "name": "F103RB_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103RB"
+      }
+    },
+    {
+      "name": "F100_HD_VL_256K24K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_256K24K"
+      }
+    },
+    {
+      "name": "F100_HD_VL_256K24K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_256K24K"
+      }
+    },
+    {
+      "name": "F100_HD_VL_384K32K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_384K32K"
+      }
+    },
+    {
+      "name": "F100_HD_VL_384K32K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_384K32K"
+      }
+    },
+    {
+      "name": "F100_HD_VL_512K32K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_512K32K"
+      }
+    },
+    {
+      "name": "F100_HD_VL_512K32K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_HD_VL_512K32K"
+      }
+    },
+    {
+      "name": "F100_LD_VL_16K4K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_LD_VL_16K4K"
+      }
+    },
+    {
+      "name": "F100_LD_VL_16K4K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_LD_VL_16K4K"
+      }
+    },
+    {
+      "name": "F100_LD_VL_32K4K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_LD_VL_32K4K"
+      }
+    },
+    {
+      "name": "F100_LD_VL_32K4K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_LD_VL_32K4K"
+      }
+    },
+    {
+      "name": "F100_MD_VL_128K8K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_MD_VL_128K8K"
+      }
+    },
+    {
+      "name": "F100_MD_VL_128K8K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_MD_VL_128K8K"
+      }
+    },
+    {
+      "name": "F100_MD_VL_64K8K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F100_MD_VL_64K8K"
+      }
+    },
+    {
+      "name": "F100_MD_VL_64K8K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F100_MD_VL_64K8K"
+      }
+    },
+    {
+      "name": "F101_HD_256K32K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_256K32K"
+      }
+    },
+    {
+      "name": "F101_HD_256K32K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_256K32K"
+      }
+    },
+    {
+      "name": "F101_HD_384K48K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_384K48K"
+      }
+    },
+    {
+      "name": "F101_HD_384K48K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_384K48K"
+      }
+    },
+    {
+      "name": "F101_HD_512K48K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_512K48K"
+      }
+    },
+    {
+      "name": "F101_HD_512K48K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_HD_512K48K"
+      }
+    },
+    {
+      "name": "F101_LD_16K4K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_LD_16K4K"
+      }
+    },
+    {
+      "name": "F101_LD_16K4K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_LD_16K4K"
+      }
+    },
+    {
+      "name": "F101_LD_32K6K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_LD_32K6K"
+      }
+    },
+    {
+      "name": "F101_LD_32K6K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_LD_32K6K"
+      }
+    },
+    {
+      "name": "F101_MD_128K16K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_MD_128K16K"
+      }
+    },
+    {
+      "name": "F101_MD_128K16K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_MD_128K16K"
+      }
+    },
+    {
+      "name": "F101_MD_64K10K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_MD_64K10K"
+      }
+    },
+    {
+      "name": "F101_MD_64K10K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_MD_64K10K"
+      }
+    },
+    {
+      "name": "F101_XL_1M80K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_XL_1M80K"
+      }
+    },
+    {
+      "name": "F101_XL_1M80K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_XL_1M80K"
+      }
+    },
+    {
+      "name": "F101_XL_768K80K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F101_XL_768K80K"
+      }
+    },
+    {
+      "name": "F101_XL_768K80K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F101_XL_768K80K"
+      }
+    },
+    {
+      "name": "F102_LD_16K4K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F102_LD_16K4K"
+      }
+    },
+    {
+      "name": "F102_LD_16K4K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F102_LD_16K4K"
+      }
+    },
+    {
+      "name": "F102_LD_32K6K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F102_LD_32K6K"
+      }
+    },
+    {
+      "name": "F102_LD_32K6K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F102_LD_32K6K"
+      }
+    },
+    {
+      "name": "F102_MD_128K16K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F102_MD_128K16K"
+      }
+    },
+    {
+      "name": "F102_MD_128K16K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F102_MD_128K16K"
+      }
+    },
+    {
+      "name": "F102_MD_64K10K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F102_MD_64K10K"
+      }
+    },
+    {
+      "name": "F102_MD_64K10K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F102_MD_64K10K"
+      }
+    },
+    {
+      "name": "F103_HD_256K48K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_256K48K"
+      }
+    },
+    {
+      "name": "F103_HD_256K48K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_256K48K"
+      }
+    },
+    {
+      "name": "F103_HD_384K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_384K64K"
+      }
+    },
+    {
+      "name": "F103_HD_384K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_384K64K"
+      }
+    },
+    {
+      "name": "F103_HD_512K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_512K64K"
+      }
+    },
+    {
+      "name": "F103_HD_512K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_HD_512K64K"
+      }
+    },
+    {
+      "name": "F103_LD_16K6K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_LD_16K6K"
+      }
+    },
+    {
+      "name": "F103_LD_16K6K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_LD_16K6K"
+      }
+    },
+    {
+      "name": "F103_LD_32K10K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_LD_32K10K"
+      }
+    },
+    {
+      "name": "F103_LD_32K10K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_LD_32K10K"
+      }
+    },
+    {
+      "name": "F103_MD_128K20K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_MD_128K20K"
+      }
+    },
+    {
+      "name": "F103_MD_128K20K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_MD_128K20K"
+      }
+    },
+    {
+      "name": "F103_MD_64K20K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_MD_64K20K"
+      }
+    },
+    {
+      "name": "F103_MD_64K20K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_MD_64K20K"
+      }
+    },
+    {
+      "name": "F103_XL_1M96K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_XL_1M96K"
+      }
+    },
+    {
+      "name": "F103_XL_1M96K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_XL_1M96K"
+      }
+    },
+    {
+      "name": "F103_XL_768K96K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F103_XL_768K96K"
+      }
+    },
+    {
+      "name": "F103_XL_768K96K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F103_XL_768K96K"
+      }
+    },
+    {
+      "name": "F105_CL_128K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_128K64K"
+      }
+    },
+    {
+      "name": "F105_CL_128K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_128K64K"
+      }
+    },
+    {
+      "name": "F105_CL_256K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_256K64K"
+      }
+    },
+    {
+      "name": "F105_CL_256K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_256K64K"
+      }
+    },
+    {
+      "name": "F105_CL_64K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_64K64K"
+      }
+    },
+    {
+      "name": "F105_CL_64K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F105_CL_64K64K"
+      }
+    },
+    {
+      "name": "F107_CL_128K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F107_CL_128K64K"
+      }
+    },
+    {
+      "name": "F107_CL_128K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F107_CL_128K64K"
+      }
+    },
+    {
+      "name": "F107_CL_256K64K_Debug",
+      "inherits": "Debug",
+      "cacheVariables": {
+        "FW_MCU": "F107_CL_256K64K"
+      }
+    },
+    {
+      "name": "F107_CL_256K64K_Release",
+      "inherits": "Release",
+      "cacheVariables": {
+        "FW_MCU": "F107_CL_256K64K"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "Debug",
+      "configurePreset": "Debug"
+    },
+    {
+      "name": "Release",
+      "configurePreset": "Release"
+    },
+    {
+      "name": "HostTests",
+      "configurePreset": "HostTests"
+    },
+    {
+      "name": "F103ZE_Debug",
+      "configurePreset": "F103ZE_Debug"
+    },
+    {
+      "name": "F103ZE_Release",
+      "configurePreset": "F103ZE_Release"
+    },
+    {
+      "name": "F103C8_Debug",
+      "configurePreset": "F103C8_Debug"
+    },
+    {
+      "name": "F103C8_Release",
+      "configurePreset": "F103C8_Release"
+    },
+    {
+      "name": "F103RB_Debug",
+      "configurePreset": "F103RB_Debug"
+    },
+    {
+      "name": "F103RB_Release",
+      "configurePreset": "F103RB_Release"
+    },
+    {
+      "name": "F100_HD_VL_256K24K_Debug",
+      "configurePreset": "F100_HD_VL_256K24K_Debug"
+    },
+    {
+      "name": "F100_HD_VL_256K24K_Release",
+      "configurePreset": "F100_HD_VL_256K24K_Release"
+    },
+    {
+      "name": "F100_HD_VL_384K32K_Debug",
+      "configurePreset": "F100_HD_VL_384K32K_Debug"
+    },
+    {
+      "name": "F100_HD_VL_384K32K_Release",
+      "configurePreset": "F100_HD_VL_384K32K_Release"
+    },
+    {
+      "name": "F100_HD_VL_512K32K_Debug",
+      "configurePreset": "F100_HD_VL_512K32K_Debug"
+    },
+    {
+      "name": "F100_HD_VL_512K32K_Release",
+      "configurePreset": "F100_HD_VL_512K32K_Release"
+    },
+    {
+      "name": "F100_LD_VL_16K4K_Debug",
+      "configurePreset": "F100_LD_VL_16K4K_Debug"
+    },
+    {
+      "name": "F100_LD_VL_16K4K_Release",
+      "configurePreset": "F100_LD_VL_16K4K_Release"
+    },
+    {
+      "name": "F100_LD_VL_32K4K_Debug",
+      "configurePreset": "F100_LD_VL_32K4K_Debug"
+    },
+    {
+      "name": "F100_LD_VL_32K4K_Release",
+      "configurePreset": "F100_LD_VL_32K4K_Release"
+    },
+    {
+      "name": "F100_MD_VL_128K8K_Debug",
+      "configurePreset": "F100_MD_VL_128K8K_Debug"
+    },
+    {
+      "name": "F100_MD_VL_128K8K_Release",
+      "configurePreset": "F100_MD_VL_128K8K_Release"
+    },
+    {
+      "name": "F100_MD_VL_64K8K_Debug",
+      "configurePreset": "F100_MD_VL_64K8K_Debug"
+    },
+    {
+      "name": "F100_MD_VL_64K8K_Release",
+      "configurePreset": "F100_MD_VL_64K8K_Release"
+    },
+    {
+      "name": "F101_HD_256K32K_Debug",
+      "configurePreset": "F101_HD_256K32K_Debug"
+    },
+    {
+      "name": "F101_HD_256K32K_Release",
+      "configurePreset": "F101_HD_256K32K_Release"
+    },
+    {
+      "name": "F101_HD_384K48K_Debug",
+      "configurePreset": "F101_HD_384K48K_Debug"
+    },
+    {
+      "name": "F101_HD_384K48K_Release",
+      "configurePreset": "F101_HD_384K48K_Release"
+    },
+    {
+      "name": "F101_HD_512K48K_Debug",
+      "configurePreset": "F101_HD_512K48K_Debug"
+    },
+    {
+      "name": "F101_HD_512K48K_Release",
+      "configurePreset": "F101_HD_512K48K_Release"
+    },
+    {
+      "name": "F101_LD_16K4K_Debug",
+      "configurePreset": "F101_LD_16K4K_Debug"
+    },
+    {
+      "name": "F101_LD_16K4K_Release",
+      "configurePreset": "F101_LD_16K4K_Release"
+    },
+    {
+      "name": "F101_LD_32K6K_Debug",
+      "configurePreset": "F101_LD_32K6K_Debug"
+    },
+    {
+      "name": "F101_LD_32K6K_Release",
+      "configurePreset": "F101_LD_32K6K_Release"
+    },
+    {
+      "name": "F101_MD_128K16K_Debug",
+      "configurePreset": "F101_MD_128K16K_Debug"
+    },
+    {
+      "name": "F101_MD_128K16K_Release",
+      "configurePreset": "F101_MD_128K16K_Release"
+    },
+    {
+      "name": "F101_MD_64K10K_Debug",
+      "configurePreset": "F101_MD_64K10K_Debug"
+    },
+    {
+      "name": "F101_MD_64K10K_Release",
+      "configurePreset": "F101_MD_64K10K_Release"
+    },
+    {
+      "name": "F101_XL_1M80K_Debug",
+      "configurePreset": "F101_XL_1M80K_Debug"
+    },
+    {
+      "name": "F101_XL_1M80K_Release",
+      "configurePreset": "F101_XL_1M80K_Release"
+    },
+    {
+      "name": "F101_XL_768K80K_Debug",
+      "configurePreset": "F101_XL_768K80K_Debug"
+    },
+    {
+      "name": "F101_XL_768K80K_Release",
+      "configurePreset": "F101_XL_768K80K_Release"
+    },
+    {
+      "name": "F102_LD_16K4K_Debug",
+      "configurePreset": "F102_LD_16K4K_Debug"
+    },
+    {
+      "name": "F102_LD_16K4K_Release",
+      "configurePreset": "F102_LD_16K4K_Release"
+    },
+    {
+      "name": "F102_LD_32K6K_Debug",
+      "configurePreset": "F102_LD_32K6K_Debug"
+    },
+    {
+      "name": "F102_LD_32K6K_Release",
+      "configurePreset": "F102_LD_32K6K_Release"
+    },
+    {
+      "name": "F102_MD_128K16K_Debug",
+      "configurePreset": "F102_MD_128K16K_Debug"
+    },
+    {
+      "name": "F102_MD_128K16K_Release",
+      "configurePreset": "F102_MD_128K16K_Release"
+    },
+    {
+      "name": "F102_MD_64K10K_Debug",
+      "configurePreset": "F102_MD_64K10K_Debug"
+    },
+    {
+      "name": "F102_MD_64K10K_Release",
+      "configurePreset": "F102_MD_64K10K_Release"
+    },
+    {
+      "name": "F103_HD_256K48K_Debug",
+      "configurePreset": "F103_HD_256K48K_Debug"
+    },
+    {
+      "name": "F103_HD_256K48K_Release",
+      "configurePreset": "F103_HD_256K48K_Release"
+    },
+    {
+      "name": "F103_HD_384K64K_Debug",
+      "configurePreset": "F103_HD_384K64K_Debug"
+    },
+    {
+      "name": "F103_HD_384K64K_Release",
+      "configurePreset": "F103_HD_384K64K_Release"
+    },
+    {
+      "name": "F103_HD_512K64K_Debug",
+      "configurePreset": "F103_HD_512K64K_Debug"
+    },
+    {
+      "name": "F103_HD_512K64K_Release",
+      "configurePreset": "F103_HD_512K64K_Release"
+    },
+    {
+      "name": "F103_LD_16K6K_Debug",
+      "configurePreset": "F103_LD_16K6K_Debug"
+    },
+    {
+      "name": "F103_LD_16K6K_Release",
+      "configurePreset": "F103_LD_16K6K_Release"
+    },
+    {
+      "name": "F103_LD_32K10K_Debug",
+      "configurePreset": "F103_LD_32K10K_Debug"
+    },
+    {
+      "name": "F103_LD_32K10K_Release",
+      "configurePreset": "F103_LD_32K10K_Release"
+    },
+    {
+      "name": "F103_MD_128K20K_Debug",
+      "configurePreset": "F103_MD_128K20K_Debug"
+    },
+    {
+      "name": "F103_MD_128K20K_Release",
+      "configurePreset": "F103_MD_128K20K_Release"
+    },
+    {
+      "name": "F103_MD_64K20K_Debug",
+      "configurePreset": "F103_MD_64K20K_Debug"
+    },
+    {
+      "name": "F103_MD_64K20K_Release",
+      "configurePreset": "F103_MD_64K20K_Release"
+    },
+    {
+      "name": "F103_XL_1M96K_Debug",
+      "configurePreset": "F103_XL_1M96K_Debug"
+    },
+    {
+      "name": "F103_XL_1M96K_Release",
+      "configurePreset": "F103_XL_1M96K_Release"
+    },
+    {
+      "name": "F103_XL_768K96K_Debug",
+      "configurePreset": "F103_XL_768K96K_Debug"
+    },
+    {
+      "name": "F103_XL_768K96K_Release",
+      "configurePreset": "F103_XL_768K96K_Release"
+    },
+    {
+      "name": "F105_CL_128K64K_Debug",
+      "configurePreset": "F105_CL_128K64K_Debug"
+    },
+    {
+      "name": "F105_CL_128K64K_Release",
+      "configurePreset": "F105_CL_128K64K_Release"
+    },
+    {
+      "name": "F105_CL_256K64K_Debug",
+      "configurePreset": "F105_CL_256K64K_Debug"
+    },
+    {
+      "name": "F105_CL_256K64K_Release",
+      "configurePreset": "F105_CL_256K64K_Release"
+    },
+    {
+      "name": "F105_CL_64K64K_Debug",
+      "configurePreset": "F105_CL_64K64K_Debug"
+    },
+    {
+      "name": "F105_CL_64K64K_Release",
+      "configurePreset": "F105_CL_64K64K_Release"
+    },
+    {
+      "name": "F107_CL_128K64K_Debug",
+      "configurePreset": "F107_CL_128K64K_Debug"
+    },
+    {
+      "name": "F107_CL_128K64K_Release",
+      "configurePreset": "F107_CL_128K64K_Release"
+    },
+    {
+      "name": "F107_CL_256K64K_Debug",
+      "configurePreset": "F107_CL_256K64K_Debug"
+    },
+    {
+      "name": "F107_CL_256K64K_Release",
+      "configurePreset": "F107_CL_256K64K_Release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "HostTests",
+      "configurePreset": "HostTests",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

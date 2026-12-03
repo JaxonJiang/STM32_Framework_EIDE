@@ -1,0 +1,9 @@
+{
+  "Core/Include/core_cm3.h": "74fb87e5c561f39588388d3bf1d5a560ee1a63f4",
+  "Core/Include/cmsis_version.h": "8b4765f186efe577be5245b59c610056d3c54cbc",
+  "Core/Include/cmsis_compiler.h": "adbf296f15a47a93e5058abddad6742bb4b9854d",
+  "Core/Include/cmsis_gcc.h": "67bda4ef3c38dadc4471129d39eb4e870dc08fc7",
+  "Core/Include/cmsis_armcc.h": "a955d4713911e6e1ca711291c52f26ca8366d595",
+  "Core/Include/mpu_armv7.h": "d9eedf81a64c381157c7cfff6f9acfb2309ddff5",
+  "LICENSE.txt": "8dada3edaf50dbc082c9a125058f25def75e625a"
+}
