@@ -333,7 +333,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=1</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -714,7 +714,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=1</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -1095,7 +1095,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -1476,7 +1476,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -1857,7 +1857,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -2238,7 +2238,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -2619,7 +2619,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -3000,7 +3000,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -3381,7 +3381,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -3762,7 +3762,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -4143,7 +4143,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -4524,7 +4524,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -4905,7 +4905,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -5286,7 +5286,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -5667,7 +5667,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -6048,7 +6048,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -6429,7 +6429,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -6810,7 +6810,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -7191,7 +7191,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -7572,7 +7572,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD_VL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=24000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -7953,7 +7953,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -8334,7 +8334,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -8715,7 +8715,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -9096,7 +9096,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -9477,7 +9477,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -9858,7 +9858,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -10239,7 +10239,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -10620,7 +10620,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -11001,7 +11001,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -11382,7 +11382,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -11763,7 +11763,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -12144,7 +12144,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -12525,7 +12525,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -12906,7 +12906,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -13287,7 +13287,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -13668,7 +13668,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -14049,7 +14049,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -14430,7 +14430,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=36000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -14811,7 +14811,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -15192,7 +15192,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -15573,7 +15573,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -15954,7 +15954,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -16335,7 +16335,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -16716,7 +16716,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -17097,7 +17097,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -17478,7 +17478,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=48000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -17859,7 +17859,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -18240,7 +18240,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -18621,7 +18621,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -19002,7 +19002,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -19383,7 +19383,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -19764,7 +19764,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_HD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -20145,7 +20145,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -20526,7 +20526,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -20907,7 +20907,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -21288,7 +21288,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_LD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=1,FW_UART_INSTANCES=1</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -21669,7 +21669,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -22050,7 +22050,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -22431,7 +22431,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -22812,7 +22812,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_MD,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -23193,7 +23193,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -23574,7 +23574,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -23955,7 +23955,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -24336,7 +24336,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_XL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -24717,7 +24717,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -25098,7 +25098,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -25479,7 +25479,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -25860,7 +25860,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -26241,7 +26241,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -26622,7 +26622,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -27003,7 +27003,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -27384,7 +27384,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -27765,7 +27765,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>
@@ -28146,7 +28146,7 @@
             <v6Rtti>0</v6Rtti>
             <VariousControls>
               <MiscControls></MiscControls>
-              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3,FW_BOARD_ATK=0</Define>
+              <Define>STM32F10X_CL,USE_STDPERIPH_DRIVER,HSE_VALUE=8000000U,FW_SYSCLK_HZ=72000000U,FW_SMALL_MEMORY=0,FW_UART_INSTANCES=3</Define>
               <Undefine></Undefine>
               <IncludePath>../../Core;../../BSP;../../BSP/Board;../../BSP/Board/LED;../../BSP/Board/KEY;../../BSP/Peripheral/UART;../../Components/Common;../../Components/RingBuffer;../../Components/CRC;../../System;../../Services/Indicators;../../Services/Console;../../App;../../Config;../../Platform/Compiler;../../Platform/STM32F103;../../Platform/CMSIS/Device;../../Platform/CMSIS/Core/Include;../../Platform/SPL/inc</IncludePath>
             </VariousControls>

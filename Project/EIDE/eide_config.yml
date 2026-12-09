@@ -431,7 +431,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=1
       incList:
         - Core
         - BSP
@@ -554,7 +553,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=1
       incList:
         - Core
         - BSP
@@ -677,7 +675,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=1
       incList:
         - Core
         - BSP
@@ -865,7 +862,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=1
       incList:
         - Core
         - BSP
@@ -1053,7 +1049,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1176,7 +1171,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1299,7 +1293,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1487,7 +1480,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1675,7 +1667,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1798,7 +1789,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -1921,7 +1911,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2109,7 +2098,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2297,7 +2285,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2420,7 +2407,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2543,7 +2529,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2731,7 +2716,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -2919,7 +2903,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3042,7 +3025,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3165,7 +3147,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3353,7 +3334,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3541,7 +3521,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3664,7 +3643,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3787,7 +3765,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -3975,7 +3952,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4163,7 +4139,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4286,7 +4261,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4409,7 +4383,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4597,7 +4570,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4785,7 +4757,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -4908,7 +4879,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5031,7 +5001,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5219,7 +5188,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5407,7 +5375,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5530,7 +5497,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5653,7 +5619,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -5841,7 +5806,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6029,7 +5993,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6152,7 +6115,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6275,7 +6237,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6463,7 +6424,6 @@ targets:
         - FW_SYSCLK_HZ=24000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6651,7 +6611,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6774,7 +6733,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -6897,7 +6855,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7085,7 +7042,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7273,7 +7229,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7396,7 +7351,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7519,7 +7473,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7707,7 +7660,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -7895,7 +7847,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8018,7 +7969,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8141,7 +8091,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8329,7 +8278,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8517,7 +8465,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8640,7 +8587,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8763,7 +8709,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -8951,7 +8896,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9139,7 +9083,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9262,7 +9205,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9385,7 +9327,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9573,7 +9514,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9761,7 +9701,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -9884,7 +9823,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10007,7 +9945,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10195,7 +10132,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10383,7 +10319,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10506,7 +10441,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10629,7 +10563,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -10817,7 +10750,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11005,7 +10937,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11128,7 +11059,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11251,7 +11181,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11439,7 +11368,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11627,7 +11555,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11750,7 +11677,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -11873,7 +11799,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12061,7 +11986,6 @@ targets:
         - FW_SYSCLK_HZ=36000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12249,7 +12173,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12372,7 +12295,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12495,7 +12417,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12683,7 +12604,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12871,7 +12791,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -12994,7 +12913,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13117,7 +13035,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13305,7 +13222,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13493,7 +13409,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13616,7 +13531,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13739,7 +13653,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -13927,7 +13840,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14115,7 +14027,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14238,7 +14149,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14361,7 +14271,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14549,7 +14458,6 @@ targets:
         - FW_SYSCLK_HZ=48000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14737,7 +14645,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14860,7 +14767,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -14983,7 +14889,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15171,7 +15076,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15359,7 +15263,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15482,7 +15385,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15605,7 +15507,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15793,7 +15694,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -15981,7 +15881,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16104,7 +16003,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16227,7 +16125,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16415,7 +16312,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16603,7 +16499,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16726,7 +16621,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -16849,7 +16743,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17037,7 +16930,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17225,7 +17117,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17348,7 +17239,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17471,7 +17361,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17659,7 +17548,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=1
         - FW_UART_INSTANCES=1
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17847,7 +17735,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -17970,7 +17857,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18093,7 +17979,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18281,7 +18166,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18469,7 +18353,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18592,7 +18475,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18715,7 +18597,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -18903,7 +18784,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19091,7 +18971,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19214,7 +19093,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19337,7 +19215,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19525,7 +19402,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19713,7 +19589,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19836,7 +19711,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -19959,7 +19833,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20147,7 +20020,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20335,7 +20207,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20458,7 +20329,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20581,7 +20451,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20769,7 +20638,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -20957,7 +20825,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21080,7 +20947,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21203,7 +21069,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21391,7 +21256,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21579,7 +21443,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21702,7 +21565,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -21825,7 +21687,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22013,7 +21874,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22201,7 +22061,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22324,7 +22183,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22447,7 +22305,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22635,7 +22492,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22823,7 +22679,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -22946,7 +22801,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -23069,7 +22923,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP
@@ -23257,7 +23110,6 @@ targets:
         - FW_SYSCLK_HZ=72000000U
         - FW_SMALL_MEMORY=0
         - FW_UART_INSTANCES=3
-        - FW_BOARD_ATK=0
       incList:
         - Core
         - BSP

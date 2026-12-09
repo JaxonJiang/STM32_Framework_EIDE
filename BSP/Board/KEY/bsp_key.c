@@ -17,19 +17,11 @@ typedef struct
     uint16_t pin;        /* 引脚位 */
     BitAction active;    /* 按下有效电平 */
 } KeyConfig;
-/* 保留统一有效按键下标 */
-/* 保留统一有效按键下标 */
-/* 保留统一逻辑编号 */
+/* 按键接线表，顺序与BspKey_Id一致 */
 static const KeyConfig keys[BSP_KEY_COUNT] = {
-#if FW_BOARD_ATK
-    {BOARD_KEY_UP_PORT, BOARD_KEY_UP_PIN, BOARD_KEY_UP_ACTIVE},
-    {BOARD_KEY0_PORT, BOARD_KEY0_PIN, BOARD_KEY0_ACTIVE},
-    {BOARD_KEY1_PORT, BOARD_KEY1_PIN, BOARD_KEY1_ACTIVE}
-#else
     {NULL, 0U, Bit_RESET},
     {BOARD_KEY0_PORT, BOARD_KEY0_PIN, BOARD_KEY0_ACTIVE},
     {NULL, 0U, Bit_RESET}
-#endif
 };
 /* 每个逻辑按键独享消抖状态，主循环单写，不共用抖动计时 */
 static BspKeyFilter filters[BSP_KEY_COUNT];

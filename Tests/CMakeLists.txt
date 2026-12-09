@@ -27,7 +27,7 @@ foreach(clock_hz IN ITEMS 8000000 24000000 36000000 48000000)
 endforeach()
 fw_test(test_scheduler Unit/test_scheduler.c Support/fake_time.c "${FW_ROOT}/System/scheduler.c")
 fw_test(test_scheduler_small Unit/test_scheduler.c Support/fake_time.c "${FW_ROOT}/System/scheduler.c")
-target_compile_definitions(test_scheduler_small PRIVATE FW_SMALL_MEMORY=1 FW_UART_INSTANCES=1 FW_BOARD_ATK=0)
+target_compile_definitions(test_scheduler_small PRIVATE FW_SMALL_MEMORY=1 FW_UART_INSTANCES=1)
 fw_test(test_sys_state Unit/test_sys_state.c "${FW_ROOT}/System/sys_state.c")
 fw_test(test_bsp_key Unit/test_bsp_key.c "${FW_ROOT}/BSP/Board/KEY/bsp_key_filter.c")
 fw_test(test_app_flow Integration/test_app_flow.c Support/fake_time.c Support/fake_board.c

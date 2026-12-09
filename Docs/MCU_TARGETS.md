@@ -18,12 +18,12 @@
 
 | 内容 | 所在位置 |
 |---|---|
-| 芯片密度宏、HSE、目标主频、板型和容量开关 | EIDE / MDK / CMake 各目标定义 |
+| 芯片密度宏、HSE、目标主频和容量开关 | EIDE / MDK / CMake 各目标定义 |
 | 正确的中断向量与启动格式 | Platform/Startup/GCC 或 Keil |
 | Flash / SRAM 上限 | Project/GCC/*.ld 或 Project/Keil/*.sct |
 | PLL、APB1和Flash等待周期 | Platform/STM32F103/system_clock.c |
 | 缓冲和任务容量 | Config/mcu_config.h、system_config.h |
-| 板级示例选择、引脚和电平 | BSP/Board/board_config.h |
+| 固定的板级引脚和电平（不随目标切换） | BSP/Board/board_config.h |
 | 独立构建目录 | build/<目标名> |
 
 Platform/STM32F103沿用已有目录名，当前代码供这些F1目标共用；芯片目标没有引入新的业务层。LD/MD/HD/XL/CL及其VL启动文件只是不同芯片的候选文件，每个目标实际编译一份。
@@ -34,7 +34,7 @@ Flash/RAM单位为KiB，主频单位为MHz。UART列是本模板预留实例数�
 
 | 目标前缀 | 芯片宏后缀 | Flash / RAM | 主频 | UART | 板级示例 |
 |---|---|---:|---:|---:|---|
-| F103ZE | HD | 512 / 64 | 72 | 3 | ATK |
+| F103ZE | HD | 512 / 64 | 72 | 3 | 通用 |
 | F103C8 | MD | 64 / 20 | 72 | 3 | 通用 |
 | F103RB | MD | 128 / 20 | 72 | 3 | 通用 |
 | F100_HD_VL_256K24K | HD_VL | 256 / 24 | 24 | 3 | 通用 |
@@ -76,9 +76,9 @@ Flash/RAM单位为KiB，主频单位为MHz。UART列是本模板预留实例数�
 
 ## 一次性板级确认
 
-切换目标可以切换芯片构建参数，不能获知实际PCB接线。所有目标假定8MHz外部晶振；当前时钟实现会拒绝其他HSE_VALUE，换晶振必须配套修改时钟实现。F103ZE保留PB5/PE5 LED、PA0/PE4/PE3按键；其他目标为PC13低有效LED、PA0高有效KEY0、USART1 PA9/PA10的通用示例。BOARD_CONFIG_CONFIRMED仍为0。
+切换目标可以切换芯片构建参数，不能获知实际PCB接线。所有目标假定8MHz外部晶振；当前时钟实现会拒绝其他HSE_VALUE，换晶振必须配套修改时钟实现。全部目标共用PC13低有效LED、PA0高有效KEY0、USART1 PA9/PA10的接线示例，切换芯片目标不改变接线。BOARD_CONFIG_CONFIRMED仍为0。
 
-实际板子首次接入时核对封装引脚、LED限流/驱动方式、按键电平、晶振、电源、UART电平及调试接口。通用板未配置KEY_UP/KEY1或LED1；读取不存在的按键返回false，操作不存在的LED返回false。需要多块板共用同一芯片时，再按真实板型扩展board_config，不把芯片型号当成PCB型号。
+实际板子首次接入时核对封装引脚、LED限流/驱动方式、按键电平、晶振、电源、UART电平及调试接口。示例未配置KEY_UP/KEY1或LED1；读取不存在的按键返回false，操作不存在的LED返回false。需要多块板共用同一芯片时，再按真实板型扩展board_config，不把芯片型号当成PCB型号。
 
 ## GCC / Keil 入口
 

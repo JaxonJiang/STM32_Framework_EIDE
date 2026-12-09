@@ -1,7 +1,7 @@
 /**************************************************************************
  * @Function name  : mcu_config.h
  * @Author         : Jaxon Jiang
- * @Description    : 目标主频、资源档位与板型配置
+ * @Description    : 目标主频与静态资源档位配置
  **************************************************************************/
 #ifndef MCU_CONFIG_H
 #define MCU_CONFIG_H
@@ -16,10 +16,6 @@
 #ifndef FW_UART_INSTANCES
 /* 本模板实际预留的UART实例数，范围1至3，不等于芯片全部UART外设数量 */
 #define FW_UART_INSTANCES 3
-#endif
-#ifndef FW_BOARD_ATK
-/* 板级示例选择：1保留原ATK接线，0采用通用示例 */
-#define FW_BOARD_ATK 1
 #endif
 #if defined(HSE_VALUE) && (HSE_VALUE != 8000000U)
 #error "Clock implementation requires 8MHz HSE; adapt system_clock.c before changing crystal"

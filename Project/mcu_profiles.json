@@ -11,15 +11,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": true,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=1"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -38,15 +36,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -65,15 +61,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -92,15 +86,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd_vl.s",
@@ -119,15 +111,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd_vl.s",
@@ -146,15 +136,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd_vl.s",
@@ -173,15 +161,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld_vl.s",
@@ -200,15 +186,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld_vl.s",
@@ -227,15 +211,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md_vl.s",
@@ -254,15 +236,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD_VL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=24000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md_vl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md_vl.s",
@@ -281,15 +261,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -308,15 +286,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -335,15 +311,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -362,15 +336,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -389,15 +361,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -416,15 +386,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -443,15 +411,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -470,15 +436,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_XL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_xl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_xl.s",
@@ -497,15 +461,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_XL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=36000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_xl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_xl.s",
@@ -524,15 +486,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=48000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -551,15 +511,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=48000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -578,15 +536,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=48000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -605,15 +561,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=48000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -632,15 +586,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -659,15 +611,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -686,15 +636,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_HD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_hd.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_hd.s",
@@ -713,15 +661,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -740,15 +686,13 @@
     "hse_hz": 8000000,
     "small_memory": true,
     "uart_instances": 1,
-    "board_atk": false,
     "defines": [
       "STM32F10X_LD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=1",
-      "FW_UART_INSTANCES=1",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=1"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_ld.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_ld.s",
@@ -767,15 +711,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -794,15 +736,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_MD",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_md.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_md.s",
@@ -821,15 +761,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_XL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_xl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_xl.s",
@@ -848,15 +786,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_XL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_xl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_xl.s",
@@ -875,15 +811,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_CL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_cl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_cl.s",
@@ -902,15 +836,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_CL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_cl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_cl.s",
@@ -929,15 +861,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_CL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_cl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_cl.s",
@@ -956,15 +886,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_CL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_cl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_cl.s",
@@ -983,15 +911,13 @@
     "hse_hz": 8000000,
     "small_memory": false,
     "uart_instances": 3,
-    "board_atk": false,
     "defines": [
       "STM32F10X_CL",
       "USE_STDPERIPH_DRIVER",
       "HSE_VALUE=8000000U",
       "FW_SYSCLK_HZ=72000000U",
       "FW_SMALL_MEMORY=0",
-      "FW_UART_INSTANCES=3",
-      "FW_BOARD_ATK=0"
+      "FW_UART_INSTANCES=3"
     ],
     "startup_gcc": "Platform/Startup/GCC/startup_stm32f10x_cl.s",
     "startup_ac5": "Platform/Startup/Keil/startup_stm32f10x_cl.s",

@@ -1,16 +1,13 @@
 # 板卡移植
 
-当前 board_config.h 提供 ATK 和通用两套未确认示例，BOARD_CONFIG_CONFIRMED=0。该宏仅记录确认状态，不阻止编译，也不能替代原理图核对。目标清单、切换步骤和各芯片容量见 MCU_TARGETS.md。
+当前 board_config.h 直接定义本工程的一套接线，切换芯片目标不再切换接线。BOARD_CONFIG_CONFIRMED=0。该宏仅记录确认状态，不阻止编译，也不能替代原理图核对。目标清单、切换步骤和各芯片容量见 MCU_TARGETS.md。
 
 | 资源 | 示例 |
 |---|---|
 | MCU | 构建目标自动选择，见 Project/mcu_profiles.json |
 | 时钟 | HSE 8MHz；F100=24MHz、F101=36MHz、F102=48MHz、F103/F105/F107=72MHz；48/72MHz时APB1除以2 |
-| F103ZE LED0/LED1 | PB5 / PE5，低有效 |
-| F103ZE KEY_UP | PA0，高有效、下拉 |
-| F103ZE KEY0/KEY1 | PE4 / PE3，低有效、上拉 |
-| 其余目标 LED0 | PC13低有效，推挽2MHz；必须确认实际LED电路及PC13电流限制 |
-| 其余目标 KEY0 | PA0高有效、下拉；未配置KEY_UP/KEY1 |
+| LED0 | PC13低有效，推挽2MHz；必须确认实际LED电路及PC13电流限制 |
+| KEY0 | PA0高有效、下拉；未配置KEY_UP/KEY1 |
 | UART1 | PA9 TX / PA10 RX，115200、8N1 |
 | UART2（未默认初始化） | PA2 TX / PA3 RX |
 | UART3（未默认初始化） | PB10 TX / PB11 RX |

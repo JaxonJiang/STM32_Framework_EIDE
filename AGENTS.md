@@ -11,7 +11,7 @@
 - 外设初始化按GPIO、通信参数、NVIC和缓冲等职责拆为模块内static函数，公开初始化入口负责校验和组织顺序；私有函数带模块前缀。初始化结构体变量统一使用<外设>_InitStructure，例如GPIO_InitStructure、USART_InitStructure、TIM_InitStructure。
 - Components 只依赖标准 C；System 不依赖 BSP、Services 或 App；禁止循环依赖。
 - Core 只负责入口和 IRQ 转发；主循环执行业务；ISR 不解析业务、打印或阻塞。
-- 引脚及有效电平集中于 BSP/Board/board_config.h。示例引脚未经原理图确认。
+- 引脚及有效电平集中于 BSP/Board/board_config.h，直接保留本工程的一套接线，不随芯片目标切换板级接线。示例引脚未经原理图确认。
 - 不增加无意义的 GPIO/DMA/NVIC 包装层，不创建空白 C 文件，不修改官方库。
 - 公共头文件只公开必要接口；状态封装在 .c；共享数据必须明确所有权及临界区。
 - 任务非抢占、非阻塞；不得无界等待；关键返回值必须检查。

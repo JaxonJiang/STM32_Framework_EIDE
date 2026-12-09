@@ -6,7 +6,9 @@
 
 ## 开始使用
 
-先阅读 Docs/MCU_TARGETS.md 选择芯片，再阅读 Docs/BOARD_PORTING.md 核对 board_config.h。F103ZE 保留 ATK 示例；其他目标为 PC13 LED、PA0 KEY0、USART1 示例；全部假定8MHz HSE，未经原理图确认。
+上传或归档前可双击根目录 `clean_project.cmd` 清理编译产物，保留源码和EIDE配置；预览与清理范围见 [Docs/CLEANUP.md](Docs/CLEANUP.md)。
+
+先阅读 Docs/MCU_TARGETS.md 选择芯片，再阅读 Docs/BOARD_PORTING.md 核对 board_config.h。所有目标使用同一套 PC13 LED、PA0 KEY0、USART1 接线示例；8MHz HSE及接线均须核对实物，切换芯片目标不会更改接线。
 
 - GCC：例如 cmake --preset F103C8_Debug，然后 cmake --build --preset F103C8_Debug。原 Debug/Release 入口默认仍是 F103ZE。
 - Keil：打开Project/Keil/stm32_framework.uvprojx，选择AC5目标。
