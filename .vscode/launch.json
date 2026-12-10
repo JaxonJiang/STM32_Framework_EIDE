@@ -1,0 +1,1189 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "F103ZE GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103ZE_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103ZE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103ZE GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103ZE_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103ZE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103C8 GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103C8_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103C8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103C8 GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103C8_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103C8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103RB GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103RB_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103RB GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103RB_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_256K24K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_256K24K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_256K24K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_256K24K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_384K32K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_384K32K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_384K32K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_384K32K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_512K32K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_512K32K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_HD_VL_512K32K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_HD_VL_512K32K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_LD_VL_16K4K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_LD_VL_16K4K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_LD_VL_16K4K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_LD_VL_16K4K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_LD_VL_32K4K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_LD_VL_32K4K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_LD_VL_32K4K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_LD_VL_32K4K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_MD_VL_128K8K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_MD_VL_128K8K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_MD_VL_128K8K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_MD_VL_128K8K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_MD_VL_64K8K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_MD_VL_64K8K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F100R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F100_MD_VL_64K8K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F100_MD_VL_64K8K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F100R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_256K32K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_256K32K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_256K32K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_256K32K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_384K48K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_384K48K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_384K48K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_384K48K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_512K48K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_512K48K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_HD_512K48K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_HD_512K48K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_LD_16K4K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_LD_16K4K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_LD_16K4K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_LD_16K4K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_LD_32K6K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_LD_32K6K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_LD_32K6K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_LD_32K6K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_MD_128K16K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_MD_128K16K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_MD_128K16K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_MD_128K16K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_MD_64K10K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_MD_64K10K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_MD_64K10K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_MD_64K10K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_XL_1M80K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_XL_1M80K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RG",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_XL_1M80K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_XL_1M80K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RG",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_XL_768K80K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_XL_768K80K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F101RF",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F101_XL_768K80K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F101_XL_768K80K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F101RF",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_LD_16K4K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_LD_16K4K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F102R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_LD_16K4K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_LD_16K4K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F102R4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_LD_32K6K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_LD_32K6K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F102R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_LD_32K6K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_LD_32K6K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F102R6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_MD_128K16K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_MD_128K16K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F102RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_MD_128K16K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_MD_128K16K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F102RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_MD_64K10K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_MD_64K10K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F102R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F102_MD_64K10K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F102_MD_64K10K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F102R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_256K48K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_256K48K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_256K48K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_256K48K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_384K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_384K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_384K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_384K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RD",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_512K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_512K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_HD_512K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_HD_512K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RE",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_LD_16K6K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_LD_16K6K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103C4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_LD_16K6K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_LD_16K6K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103C4",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_LD_32K10K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_LD_32K10K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103C6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_LD_32K10K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_LD_32K10K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103C6",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_MD_128K20K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_MD_128K20K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103CB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_MD_128K20K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_MD_128K20K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103CB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_MD_64K20K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_MD_64K20K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103C8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_MD_64K20K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_MD_64K20K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103C8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_XL_1M96K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_XL_1M96K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RG",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_XL_1M96K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_XL_1M96K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RG",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_XL_768K96K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_XL_768K96K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F103RF",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F103_XL_768K96K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F103_XL_768K96K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F103RF",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_128K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_128K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F105RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_128K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_128K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F105RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_256K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_256K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F105RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_256K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_256K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F105RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_64K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_64K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F105R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F105_CL_64K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F105_CL_64K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F105R8",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F107_CL_128K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F107_CL_128K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F107RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F107_CL_128K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F107_CL_128K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F107RB",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F107_CL_256K64K GCC Debug",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F107_CL_256K64K_GCC_Debug/stm32_framework.elf",
+      "device": "STM32F107RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    },
+    {
+      "name": "F107_CL_256K64K GCC Release",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "openocd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/F107_CL_256K64K_GCC_Release/stm32_framework.elf",
+      "device": "STM32F107RC",
+      "runToEntryPoint": "main",
+      "serverpath": "${config:EIDE.OpenOCD.ExePath}",
+      "armToolchainPath": "${config:EIDE.ARM.GCC.InstallDirectory}/bin",
+      "configFiles": [
+        "interface/stlink.cfg",
+        "target/stm32f1x.cfg"
+      ]
+    }
+  ]
+}

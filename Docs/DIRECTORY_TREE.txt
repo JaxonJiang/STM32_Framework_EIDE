@@ -1,0 +1,224 @@
+STM32_Framework_EIDE-main/
+├── .eide/
+│   ├── eide.yml
+│   ├── env.ini
+│   └── files.options.yml
+├── .gitignore
+├── .vscode/
+│   └── launch.json
+├── AGENTS.md
+├── App/
+│   ├── app_tasks.c
+│   ├── app_tasks.h
+│   ├── app.c
+│   └── app.h
+├── BSP/
+│   ├── Board/
+│   │   ├── board_config.h
+│   │   └── LED/
+│   │       ├── bsp_led.c
+│   │       ├── bsp_led.h
+│   │       └── README.md
+│   ├── bsp.c
+│   ├── bsp.h
+│   └── Peripheral/
+│       └── README.md
+├── CHANGELOG.md
+├── clean_project.cmd
+├── clean_project.ps1
+├── CMakeLists.txt
+├── CMakePresets.json
+├── Components/
+│   └── Common/
+│       └── fw_types.h
+├── Config/
+│   ├── app_config.h
+│   ├── mcu_config.h
+│   ├── system_config.h
+│   └── version.h
+├── Core/
+│   ├── main.c
+│   ├── stm32f10x_conf.h
+│   └── stm32f10x_it.c
+├── Devices/
+│   └── README.md
+├── Docs/
+│   ├── ARCHITECTURE.md
+│   ├── CODING_STANDARD.md
+│   ├── DIRECTORY_TREE.txt
+│   ├── MCU_TARGETS.md
+│   ├── TEST_PLAN.md
+│   └── VALIDATION.md
+├── Platform/
+│   ├── CMSIS/
+│   │   ├── Core/
+│   │   │   └── Include/
+│   │   │       ├── cmsis_armcc.h
+│   │   │       ├── cmsis_compiler.h
+│   │   │       ├── cmsis_gcc.h
+│   │   │       ├── cmsis_version.h
+│   │   │       ├── core_cm3.h
+│   │   │       └── mpu_armv7.h
+│   │   ├── Device/
+│   │   │   ├── stm32f10x.h
+│   │   │   └── system_stm32f10x.h
+│   │   ├── LICENSE.txt
+│   │   └── official_blob_ids.json
+│   ├── Compiler/
+│   │   ├── compiler_port.h
+│   │   ├── retarget_ac5.c
+│   │   └── retarget_gcc.c
+│   ├── README.md
+│   ├── SPL/
+│   │   ├── inc/
+│   │   │   ├── misc.h
+│   │   │   ├── stm32f10x_flash.h
+│   │   │   ├── stm32f10x_gpio.h
+│   │   │   └── stm32f10x_rcc.h
+│   │   └── src/
+│   │       ├── misc.c
+│   │       ├── stm32f10x_flash.c
+│   │       ├── stm32f10x_gpio.c
+│   │       └── stm32f10x_rcc.c
+│   ├── Startup/
+│   │   ├── GCC/
+│   │   │   ├── README.md
+│   │   │   ├── startup_stm32f10x_cl.s
+│   │   │   ├── startup_stm32f10x_hd_vl.s
+│   │   │   ├── startup_stm32f10x_hd.s
+│   │   │   ├── startup_stm32f10x_ld_vl.s
+│   │   │   ├── startup_stm32f10x_ld.s
+│   │   │   ├── startup_stm32f10x_md_vl.s
+│   │   │   ├── startup_stm32f10x_md.s
+│   │   │   └── startup_stm32f10x_xl.s
+│   │   └── Keil/
+│   │       ├── README.md
+│   │       ├── startup_stm32f10x_cl.s
+│   │       ├── startup_stm32f10x_hd_vl.s
+│   │       ├── startup_stm32f10x_hd.s
+│   │       ├── startup_stm32f10x_ld_vl.s
+│   │       ├── startup_stm32f10x_ld.s
+│   │       ├── startup_stm32f10x_md_vl.s
+│   │       ├── startup_stm32f10x_md.s
+│   │       └── startup_stm32f10x_xl.s
+│   ├── STM32F103/
+│   │   ├── sys_time_port.c
+│   │   ├── sys_time_port.h
+│   │   ├── system_clock.c
+│   │   └── system_clock.h
+│   └── vendor_manifest.json
+├── Project/
+│   ├── EIDE/
+│   │   ├── build.mjs
+│   │   ├── eide_config.yml
+│   │   └── README.md
+│   ├── GCC/
+│   │   ├── arm_none_eabi.cmake
+│   │   ├── f100_hd_vl_256k24k_flash.ld
+│   │   ├── f100_hd_vl_384k32k_flash.ld
+│   │   ├── f100_hd_vl_512k32k_flash.ld
+│   │   ├── f100_ld_vl_16k4k_flash.ld
+│   │   ├── f100_ld_vl_32k4k_flash.ld
+│   │   ├── f100_md_vl_128k8k_flash.ld
+│   │   ├── f100_md_vl_64k8k_flash.ld
+│   │   ├── f101_hd_256k32k_flash.ld
+│   │   ├── f101_hd_384k48k_flash.ld
+│   │   ├── f101_hd_512k48k_flash.ld
+│   │   ├── f101_ld_16k4k_flash.ld
+│   │   ├── f101_ld_32k6k_flash.ld
+│   │   ├── f101_md_128k16k_flash.ld
+│   │   ├── f101_md_64k10k_flash.ld
+│   │   ├── f101_xl_1m80k_flash.ld
+│   │   ├── f101_xl_768k80k_flash.ld
+│   │   ├── f102_ld_16k4k_flash.ld
+│   │   ├── f102_ld_32k6k_flash.ld
+│   │   ├── f102_md_128k16k_flash.ld
+│   │   ├── f102_md_64k10k_flash.ld
+│   │   ├── f103_hd_256k48k_flash.ld
+│   │   ├── f103_hd_384k64k_flash.ld
+│   │   ├── f103_hd_512k64k_flash.ld
+│   │   ├── f103_ld_16k6k_flash.ld
+│   │   ├── f103_ld_32k10k_flash.ld
+│   │   ├── f103_md_128k20k_flash.ld
+│   │   ├── f103_md_64k20k_flash.ld
+│   │   ├── f103_xl_1m96k_flash.ld
+│   │   ├── f103_xl_768k96k_flash.ld
+│   │   ├── f103c8_flash.ld
+│   │   ├── f103rb_flash.ld
+│   │   ├── f103ze_flash.ld
+│   │   ├── f105_cl_128k64k_flash.ld
+│   │   ├── f105_cl_256k64k_flash.ld
+│   │   ├── f105_cl_64k64k_flash.ld
+│   │   ├── f107_cl_128k64k_flash.ld
+│   │   ├── f107_cl_256k64k_flash.ld
+│   │   ├── mcu_select.cmake
+│   │   ├── openocd.cfg
+│   │   ├── README.md
+│   │   └── stm32f103ze_flash.ld
+│   ├── Keil/
+│   │   ├── f100_hd_vl_256k24k.sct
+│   │   ├── f100_hd_vl_384k32k.sct
+│   │   ├── f100_hd_vl_512k32k.sct
+│   │   ├── f100_ld_vl_16k4k.sct
+│   │   ├── f100_ld_vl_32k4k.sct
+│   │   ├── f100_md_vl_128k8k.sct
+│   │   ├── f100_md_vl_64k8k.sct
+│   │   ├── f101_hd_256k32k.sct
+│   │   ├── f101_hd_384k48k.sct
+│   │   ├── f101_hd_512k48k.sct
+│   │   ├── f101_ld_16k4k.sct
+│   │   ├── f101_ld_32k6k.sct
+│   │   ├── f101_md_128k16k.sct
+│   │   ├── f101_md_64k10k.sct
+│   │   ├── f101_xl_1m80k.sct
+│   │   ├── f101_xl_768k80k.sct
+│   │   ├── f102_ld_16k4k.sct
+│   │   ├── f102_ld_32k6k.sct
+│   │   ├── f102_md_128k16k.sct
+│   │   ├── f102_md_64k10k.sct
+│   │   ├── f103_hd_256k48k.sct
+│   │   ├── f103_hd_384k64k.sct
+│   │   ├── f103_hd_512k64k.sct
+│   │   ├── f103_ld_16k6k.sct
+│   │   ├── f103_ld_32k10k.sct
+│   │   ├── f103_md_128k20k.sct
+│   │   ├── f103_md_64k20k.sct
+│   │   ├── f103_xl_1m96k.sct
+│   │   ├── f103_xl_768k96k.sct
+│   │   ├── f103c8.sct
+│   │   ├── f103rb.sct
+│   │   ├── f103ze.sct
+│   │   ├── f105_cl_128k64k.sct
+│   │   ├── f105_cl_256k64k.sct
+│   │   ├── f105_cl_64k64k.sct
+│   │   ├── f107_cl_128k64k.sct
+│   │   ├── f107_cl_256k64k.sct
+│   │   ├── README.md
+│   │   ├── stm32_framework.uvprojx
+│   │   └── stm32f103ze.sct
+│   ├── mcu_profiles.json
+│   └── sources.json
+├── README.md
+├── Services/
+│   └── Indicators/
+│       ├── indicator_service.c
+│       └── indicator_service.h
+├── stm32_framework.code-workspace
+├── System/
+│   ├── scheduler.c
+│   ├── scheduler.h
+│   ├── sys_time.c
+│   └── sys_time.h
+└── Tests/
+    ├── CMakeLists.txt
+    ├── Integration/
+    │   └── README.md
+    ├── Support/
+    │   ├── fake_time_port.c
+    │   ├── fake_time.c
+    │   ├── fake_time.h
+    │   └── test_check.h
+    └── Unit/
+        ├── test_indicator.c
+        ├── test_scheduler.c
+        └── test_sys_time.c

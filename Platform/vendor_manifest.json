@@ -1,0 +1,122 @@
+[
+  {
+    "file": "SPL/inc/misc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "40c918f726035dfa67a7bfadefac8e922196d7918f915a7f2db1e652625c7e41"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_flash.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "952ca72ee4d01e49d392d55af2b146bd9f15763230660334e78ac2cad8cb8982"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_gpio.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "ef945fe7b2e4a8f3bf8fa22d44274085444dec80424f91606a1467ea4e69626f"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_rcc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "894e140a70b0cdc94e4e96c5011def9dca5a103752783c3bb7cab538fc426f9e"
+  },
+  {
+    "file": "SPL/src/misc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "152c632e56151b2564121c56ff359d0f041621f0da6ed101d7fd376a139a5c75"
+  },
+  {
+    "file": "SPL/src/stm32f10x_flash.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "a04fcf26499252a6b02de1cefd33c26b8802d5ff1f9bef920bbddeefdd602f43"
+  },
+  {
+    "file": "SPL/src/stm32f10x_gpio.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "8255650b583b2bab2c320e0974309a6ccf26f661e7ad1b54282c0f0e2b9a1acf"
+  },
+  {
+    "file": "SPL/src/stm32f10x_rcc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "f23bbc9b83e44e69f5dc34f072867f0087a3eb0452034ab09c363088d2354cd9"
+  },
+  {
+    "file": "CMSIS/Device/stm32f10x.h",
+    "source": "existing ST device header (unmodified)",
+    "sha256": "4ee722d262c1e7d7505d7dc7eeb8ccaaf67158b51ee4bc177397cd64e74e1b3a"
+  },
+  {
+    "file": "CMSIS/Device/system_stm32f10x.h",
+    "source": "existing ST device header (unmodified)",
+    "sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d"
+  },
+  {
+    "file": "CMSIS/Core/Include/core_cm3.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/core_cm3.h",
+    "sha256": "c9937781259a8897adf514445441c68570087d6a72a558d8a4afe75cdb62dbd2"
+  },
+  {
+    "file": "CMSIS/Core/Include/cmsis_version.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_version.h",
+    "sha256": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3"
+  },
+  {
+    "file": "CMSIS/Core/Include/cmsis_compiler.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_compiler.h",
+    "sha256": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8"
+  },
+  {
+    "file": "CMSIS/Core/Include/cmsis_gcc.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_gcc.h",
+    "sha256": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617"
+  },
+  {
+    "file": "CMSIS/Core/Include/cmsis_armcc.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/cmsis_armcc.h",
+    "sha256": "5bc0d7ed8e36e9bcb868c4042fff350c702eca305df4162fb00384789e35ee1c"
+  },
+  {
+    "file": "CMSIS/Core/Include/mpu_armv7.h",
+    "source": "https://raw.githubusercontent.com/ARM-software/CMSIS_5/5.9.0/CMSIS/Core/Include/mpu_armv7.h",
+    "sha256": "29206b52ee02290ed6f5a5415ebd4187de802cf176d9b3cb844390d8e5571372"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_hd.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "1ad6e0a965254d4cd1a6cc289011214c8d3f1468d77e9ad1f235d80792cda2fc"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_md.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "8bff69adff662663c0fcbee4cfbeb3ed9ff2b7501527f24815789f2736420d23"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_hd_vl.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "1c20befd815cc2707370a3ff530c0e050db4a90d5d76a270290e3c3495f76f3c"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_ld_vl.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "ad7afad5352f4ebef018c689d40fda1834805c8a9c3f67a3826f6e8d15d2f41f"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_md_vl.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "4d453f0a56a416ef6f1f6ff3f3ecdd3e65c1f055b46c0be1fde0bcf47535498b"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_ld.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "d36ebab687be79789ac7250e1e70310ae7ea4f7de7a6fddc1deda4a134263977"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_xl.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "0946ba9c61c7cf85f5669b0ce38cf393177e5e1a735666331587dcf124019a18"
+  },
+  {
+    "file": "Startup/Keil/startup_stm32f10x_cl.s",
+    "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
+    "sha256": "fe249e5ec3856feb2596bda8a09eed91a5b7d634abc96fc2981c24c1260e204d"
+  }
+]

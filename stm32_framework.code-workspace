@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "C_Cpp.default.configurationProvider": "cl.eide",
+    "files.encoding": "utf8"
+  },
+  "extensions": {
+    "recommendations": [
+      "cl.eide",
+      "marus25.cortex-debug"
+    ]
+  }
+}
