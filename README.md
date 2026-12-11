@@ -11,3 +11,5 @@ APP_LED_PERIOD_MS=10表示每10ms检查一次；APP_LED_NORMAL_INTERVAL_MS=500�
 串口、按键、CRC、RingBuffer、命令、诊断及状态机实现已从本工程删除，后面按学习进度逐项添加。修改前完整ZIP备份：E:/Learning/Exercises/Other_Data/.led_only_work/STM32_Framework_EIDE-main_before.zip。验证见Docs/VALIDATION.md。
 
 保留原始框架的基础层级，只添加一个LED模块。BSP/Peripheral暂时预留；其他外设和组件不提前创建模块目录，实际需要时再添加。
+
+Platform/SPL保留完整23个源文件和23个头文件，未使用的官方驱动仅供后续接入，当前不编译、不初始化。当前应用仍只有一个LED，未恢复串口或按键等BSP业务模块。

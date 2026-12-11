@@ -2,27 +2,233 @@
   {
     "file": "SPL/inc/misc.h",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "40c918f726035dfa67a7bfadefac8e922196d7918f915a7f2db1e652625c7e41"
+    "sha256": "92b8e9ce063e57a3b6f35768c58f16df53ef31e2436fb23f477d495c9b4d59b6",
+    "upstream_sha256": "40c918f726035dfa67a7bfadefac8e922196d7918f915a7f2db1e652625c7e41",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_adc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "7a6981a638c81e1b38ea75157d7e980d5b06b8dd25b23d0ab4dd532a5a07e66b",
+    "upstream_sha256": "005a122259e9657bd6b3171dd0e478c143c2a70f8e364b505b84f3fd0a8b1b9f",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_bkp.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "bf982e45796135f3ef5a1b5560d514f79649491c6e52dce4c8f743d1b60508ec",
+    "upstream_sha256": "bd3ae6fe6a6e617216d60a11a7437be97dca2ea02f3ad78afe889850473fdb16",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_can.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "b01998c5430917682c4d27d5513d9ed8528e444310efeca53ee087c456ce9082",
+    "upstream_sha256": "df4e1602f2b208b335fa22890908ff518de18c6e27ffb94b92cd498e8212b248",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_cec.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "dce46df3d79a6a6006c1ee90ad0b83f8edf93da904a1c18863969cafedb8747a",
+    "upstream_sha256": "620485eb06b33c96a5a8de3fb1116db876162a44da15441883f0cc675e890059",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_crc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "6dd4e3f6f3eed4b54da76ee5504b37e5503fbfed2f1509cf671d2c68332dbc43",
+    "upstream_sha256": "98e5537eb5e8837de2170472b774d9f9559f14b60dfcb09d9f839611bc18cb66",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_dac.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "ae78205b38516a8ebaa25441033a42e1affbdc28e795e7c30e44cc80e867fe62",
+    "upstream_sha256": "446107ab9e933ccc284be0cd8f0c32edc3e96ba6f990dea8bd1f1cf080d35ef6",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_dbgmcu.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "1641529f8f91f6be54a02f751004319c270edb81e8fffc34bc69345d4a79a83c",
+    "upstream_sha256": "998751256df8a0423dc73be45e489fc04cb2b124a6f04a6ad65e4d53e59f45ba",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_dma.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "a956ef05e713e4da2276331f6a224bc67391052a679c83ed05de652b96e60314",
+    "upstream_sha256": "2ba038050d07735a42645f2508e62078c217dc750878097f7f113660e0d58ffb",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_exti.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "0877f2fd902a4a99446653d88b17668c78ed476c1229ab459137d728df6f8d62",
+    "upstream_sha256": "661b039483459137a58bfdea7522528b9b6e923d61966d4c7c8a5035bd375f5f",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/inc/stm32f10x_flash.h",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "952ca72ee4d01e49d392d55af2b146bd9f15763230660334e78ac2cad8cb8982"
+    "sha256": "c55e942c837b1aa592485e80fbd9080482f1f125b68add3074aba2be782ed50e",
+    "upstream_sha256": "952ca72ee4d01e49d392d55af2b146bd9f15763230660334e78ac2cad8cb8982",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_fsmc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "34ea6aae20d02d18e357fc5f26890f6bacefd85b70c0107af82ed83c67742e02",
+    "upstream_sha256": "b2e640d05f6dd11e1fe70bfa0db8aa53cb0a918eef412d6a35630b1357dc5ff6",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/inc/stm32f10x_gpio.h",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "ef945fe7b2e4a8f3bf8fa22d44274085444dec80424f91606a1467ea4e69626f"
+    "sha256": "8aa88edb0ec620ae0f70ad44e7fca97cd399e0c24079a63601069ee4a2845b7d",
+    "upstream_sha256": "ef945fe7b2e4a8f3bf8fa22d44274085444dec80424f91606a1467ea4e69626f",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_i2c.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "023a827b85a593be57662e2d750355a2ebc7185d699ae3f45ea033379c0afee3",
+    "upstream_sha256": "08b14d416090815765a02e6fecf78cbdd3de4ad330d3bc04b2133f8f4f3f2daa",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_iwdg.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "5754d0a80db3759bedd8e1f992206fda210e3f31781eb8ae2bfefed26557333e",
+    "upstream_sha256": "4a0e65ceebeb69dee10923ab5478938ec7af1357849fbf862d45d19dbb01091a",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_pwr.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "756847dd3323b668a67c3ebe18258898dff89d741acbf7cea4d581f5cdc35304",
+    "upstream_sha256": "b7b31d2bfb3d56e763d70e9db4eecfc996664619916ac4bee9d9928430ffac79",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/inc/stm32f10x_rcc.h",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "894e140a70b0cdc94e4e96c5011def9dca5a103752783c3bb7cab538fc426f9e"
+    "sha256": "eb9a2dd627aade67e937994e03214fa483e8a7d8fb1dfad0ab578105ecdbb9d6",
+    "upstream_sha256": "894e140a70b0cdc94e4e96c5011def9dca5a103752783c3bb7cab538fc426f9e",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_rtc.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "2ade7c0f0e31fc6bd4d2f6216575d6165f99d9aec7039fad15c053d7e2a14fed",
+    "upstream_sha256": "4a0ef73054c3f7f7ad325c6ef0268edb3c5e8987978bdac8a695dc548e13b94c",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_sdio.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "bad0a129a06ed6025f81247be5a7a6d63bf9c6a1661503a250994d17728d964b",
+    "upstream_sha256": "35f5d75421ab3c76d1d76e2c26d0910864161966cc16b74f8327c173ae123deb",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_spi.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "c883213466b5aa203fcb22599454e60742a8c6406d52fbf0a9497717be7e3ebd",
+    "upstream_sha256": "e5dce165ef95fd872a8802cc4f9205b389e4ecdd28a0d74f8aa6c9c3d1ea4225",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_tim.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "9128c2fd5c15c76e4165dcab17099c5ee85d495ed63584f5f8217bd99b1c6c56",
+    "upstream_sha256": "dddf89f9b7134a2f15ed9cc2521589ee9a2e18c0553a6017c71b5d5b394524e5",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_usart.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "0c8ea6438ee37c44d263f7e861d4d45687d35bf7a99430b24bb4a0d9b0f52bb9",
+    "upstream_sha256": "9d4c2067e54defd64b000076e6561726d758c872d354bed6eea66a6767c08bce",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/inc/stm32f10x_wwdg.h",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "e70993561d77cf26f95ee1e1227bb13486d9835639939f4a3aa96dfa218a5179",
+    "upstream_sha256": "eb1a01bbaa33babc416d8ecdb40b5a97a21522eb5c7952ba1bec09924580790e",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/src/misc.c",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "152c632e56151b2564121c56ff359d0f041621f0da6ed101d7fd376a139a5c75"
+    "sha256": "7c578133f5ab63c74d7e53ac2f66ff7ca13e25a7c5a99a3d565139e2a78e06a8",
+    "upstream_sha256": "152c632e56151b2564121c56ff359d0f041621f0da6ed101d7fd376a139a5c75",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_adc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "c5a18cc77d78b64e94b8e872a02ede1c23829eaa33b34aa6cd0b9ccae8a2f0a5",
+    "upstream_sha256": "d269b826f617c7b1426155cdfc8a220d05aee74580b80b92f86bf33ea9d8be98",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_bkp.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "e36e255369e9e84d3e90c544c56c6ee37848dd25ba98da2025e862745cbbff7b",
+    "upstream_sha256": "f78d5077029cfec54da52ea4f9d8796dabdf1da5dc6cc29e3395e0f6923645a0",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_can.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "6bae6239993ff54e22bcfc987ec75b41ffc11af78e122fa33314a9277a6f6c92",
+    "upstream_sha256": "bf9d3bec0785b8f28d9eb046bc67181071586e10014d4f595ba0e582257f31ad",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_cec.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "452a4d312533d600def5c610767c0587028fb60b85f9ca4bcb870f4c863bb5e7",
+    "upstream_sha256": "5cf689d7a2ecc3244b18099ae254dc6b0bff023406c898a82dbbd42a29b86e7c",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_crc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "67d8f70692b9603345c3a34ad153d8cbce7cdb6601916f695134bdb70e899479",
+    "upstream_sha256": "962aa1381467118ee7e9bea68ad01b3ca3f9fbbd749242211e2d340bf896d0d4",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_dac.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "095e8075355148f733f971c956143becc5a3d48a92e78d252948596773a876bd",
+    "upstream_sha256": "789a92c1dbb0dc74688fff8e415a93da816956a7a44882488d25af7ac055cbc7",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_dbgmcu.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "971934840eeac91c4d1903b147f236c83d2391c3eefd8ef29ff9cdbc619713ce",
+    "upstream_sha256": "9bfb6f964cd3b06a04c67772e52f31814e5a3d39a951a27bf9f2ef352237e23d",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_dma.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "bc2f29107b047167713e2f041818c12283590a211ec51244bdb140fbb1527e06",
+    "upstream_sha256": "b0ac759af150deaa84d8a337a8873a2fbc03e36b1db6623175ab2443efa45d6f",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_exti.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "69b79c31b8911d060f2b5902e54ba4e44e0c8f6b1daddb54dac0c3d22993e962",
+    "upstream_sha256": "5783d10d46275d8baee9f2861cf434b5c12a4bc8f42ed4af9e503c1818941ebe",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/src/stm32f10x_flash.c",
@@ -30,14 +236,84 @@
     "sha256": "a04fcf26499252a6b02de1cefd33c26b8802d5ff1f9bef920bbddeefdd602f43"
   },
   {
+    "file": "SPL/src/stm32f10x_fsmc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "d04182cd90a3cccabea56c0c852384511b77e567fac9a1d98f33aa5de0e30ce5",
+    "upstream_sha256": "1b623840bba04095a150fcf051fd2a3df4838799b96ae2e36f28675e92c23e44",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
     "file": "SPL/src/stm32f10x_gpio.c",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "8255650b583b2bab2c320e0974309a6ccf26f661e7ad1b54282c0f0e2b9a1acf"
+    "sha256": "a213ab5d04370c0f90f4c3dd89bf03beacca88840d97631ef7c41a52daf50b22",
+    "upstream_sha256": "8255650b583b2bab2c320e0974309a6ccf26f661e7ad1b54282c0f0e2b9a1acf",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_i2c.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "5014d8cf824a3f3d4fca09241352e82177752ebf2a5a97a6de2fb8968e6d44c9"
+  },
+  {
+    "file": "SPL/src/stm32f10x_iwdg.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "0622bdcf9950468803222546b103bb897687f133cdc747f8d24cd65ec271ff64",
+    "upstream_sha256": "bdae6086ce189dac8d464d10bb2ab58a957bbd8f89834e1cc7716faf3e34c9ce",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_pwr.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "ba342c6c2f7311182af802dc6344351d842449bfa4c040f44fb2f744a120a5c1",
+    "upstream_sha256": "3f8c77033caad162a69fe9780d7be2ab973f02be0e736e37c2e633f4a4e2bd28",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "SPL/src/stm32f10x_rcc.c",
     "source": "existing ST SPL V3.5.0 (unmodified)",
-    "sha256": "f23bbc9b83e44e69f5dc34f072867f0087a3eb0452034ab09c363088d2354cd9"
+    "sha256": "9abe325c0633c20a3d2c30f6751a8820fa37d97465b8588ad10f6855660389a5",
+    "upstream_sha256": "f23bbc9b83e44e69f5dc34f072867f0087a3eb0452034ab09c363088d2354cd9",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_rtc.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "32ff23e917fe8ddab8ad526c26d0402e00aa546680b137b26f4468fab17903ec",
+    "upstream_sha256": "59bc07137d60efbbf69703b88e72bb2153c2e97beee16a1d262a7050686fb00b",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_sdio.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "1b3f2d69fd4a203091bf25cb927bfba31f86fd56cfa5c0438bdd617e437dcbe2",
+    "upstream_sha256": "d042b43fbfd5431719a7310ebe2d38c861a663d07e0c0735e466785e07fc1d97",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_spi.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "1a364ae775d9394e5df6a76aa095ac6d398c835402f8144912e9007bf3aa958d",
+    "upstream_sha256": "0214f213058353f2fd9d3a4036ccabbea0b73b60aae0652acf36df539adbb9c6",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_tim.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "75d7a2e4e58d70ea0692b3f2b0e77d194961bd5b0b131317f4ead3e0a72f6e0e",
+    "upstream_sha256": "bd12bf18b03b8585ac2ba6bd0e80ec39d8fd0c89307eb54f5a7be38a46894d03",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
+  },
+  {
+    "file": "SPL/src/stm32f10x_usart.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "6d7af47017b01eb260fb7699f5c483e0a8576b4c780069a99975b7c6443030dd"
+  },
+  {
+    "file": "SPL/src/stm32f10x_wwdg.c",
+    "source": "existing ST SPL V3.5.0 (unmodified)",
+    "sha256": "5a2200abb1fb74275c0698a6b10abb89b93ace82ad1b35072ac6b1ecf306045c",
+    "upstream_sha256": "1d51fbbe3da7731b2303408f00693b51dbf62226590b1264cbbf35be01aa90ea",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "CMSIS/Device/stm32f10x.h",
@@ -47,7 +323,9 @@
   {
     "file": "CMSIS/Device/system_stm32f10x.h",
     "source": "existing ST device header (unmodified)",
-    "sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d"
+    "sha256": "bf3a85d4a7044b8ec73af05869a5ba06fbea659b1537f4eb76d5c7083c90fb41",
+    "upstream_sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "CMSIS/Core/Include/core_cm3.h",
@@ -82,41 +360,57 @@
   {
     "file": "Startup/Keil/startup_stm32f10x_hd.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "1ad6e0a965254d4cd1a6cc289011214c8d3f1468d77e9ad1f235d80792cda2fc"
+    "sha256": "00b2d696852f030216daa1594a0501a51cba69a39b7d1e1f94c5dff1760ea973",
+    "upstream_sha256": "1ad6e0a965254d4cd1a6cc289011214c8d3f1468d77e9ad1f235d80792cda2fc",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_md.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "8bff69adff662663c0fcbee4cfbeb3ed9ff2b7501527f24815789f2736420d23"
+    "sha256": "bcf311ae1a3ebadb0b1e8b30d208a6fb80cb2e8fa98c7d3d214da3c006ba8e8a",
+    "upstream_sha256": "8bff69adff662663c0fcbee4cfbeb3ed9ff2b7501527f24815789f2736420d23",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_hd_vl.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "1c20befd815cc2707370a3ff530c0e050db4a90d5d76a270290e3c3495f76f3c"
+    "sha256": "7118c43f49140994318e42021d624c6d912ae5412a621fbc9144bb336acbffa6",
+    "upstream_sha256": "1c20befd815cc2707370a3ff530c0e050db4a90d5d76a270290e3c3495f76f3c",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_ld_vl.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "ad7afad5352f4ebef018c689d40fda1834805c8a9c3f67a3826f6e8d15d2f41f"
+    "sha256": "b6e956f486d793155b4db11d5e8c6f87634dcab2ba6c241fae5fb1a1fdf6c598",
+    "upstream_sha256": "ad7afad5352f4ebef018c689d40fda1834805c8a9c3f67a3826f6e8d15d2f41f",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_md_vl.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "4d453f0a56a416ef6f1f6ff3f3ecdd3e65c1f055b46c0be1fde0bcf47535498b"
+    "sha256": "4e21e1fde011aad8b2cef02d94f8d660fa2e6a2b337c1b02fb6f8669cdc7addb",
+    "upstream_sha256": "4d453f0a56a416ef6f1f6ff3f3ecdd3e65c1f055b46c0be1fde0bcf47535498b",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_ld.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "d36ebab687be79789ac7250e1e70310ae7ea4f7de7a6fddc1deda4a134263977"
+    "sha256": "e8a8295c43e7e49914d1800530aac8eca4d8405cbf3cf423087ac143192982d3",
+    "upstream_sha256": "d36ebab687be79789ac7250e1e70310ae7ea4f7de7a6fddc1deda4a134263977",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_xl.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "0946ba9c61c7cf85f5669b0ce38cf393177e5e1a735666331587dcf124019a18"
+    "sha256": "0b951d7f9dba678431a7446dc0625b072e3297450cbc7ce33ad8c3e81358e404",
+    "upstream_sha256": "0946ba9c61c7cf85f5669b0ce38cf393177e5e1a735666331587dcf124019a18",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   },
   {
     "file": "Startup/Keil/startup_stm32f10x_cl.s",
     "source": "Existing ST SPL V3.5.0 ARMASM startup (unmodified)",
-    "sha256": "fe249e5ec3856feb2596bda8a09eed91a5b7d634abc96fc2981c24c1260e204d"
+    "sha256": "4a0ee1a93a067fa4d339a6d735c5f8cb73ad6d6dac88b4d0cb9a22da0399ea08",
+    "upstream_sha256": "fe249e5ec3856feb2596bda8a09eed91a5b7d634abc96fc2981c24c1260e204d",
+    "note": "Packaged LF line endings; content matches upstream after CRLF normalization"
   }
 ]

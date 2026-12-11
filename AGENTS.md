@@ -28,3 +28,4 @@
 - 基础层级目录保留，具体模块目录按需创建；当前只保留LED模块，不预建UART、ADC、TIM、SPI、I2C、KEY、Relay、RS485、CRC、RingBuffer、Console或Motion目录。
 - BSP等集中初始化入口即使当前只有一个模块，也保持多模块书写方式：逐项调用并分别保存bool结果，最后统一汇总返回；不简写成直接return某个模块的初始化调用，不添加未实现模块占位调用。
 - App_Init保持App_Context_Init、App_System_Init、App_Bsp_Init、App_Services_Init、App_Tasks_Init分组。即使当前只有LED，也不把阶段实现全部展开到App_Init里；各组只调用已实现模块，不恢复已删除功能。依赖阶段失败立即返回，避免使用未就绪资源。
+- 官方CMSIS/SPL保持完整库文件，不因当前仅使用LED而删除未使用的官方驱动；只控制各目标参与编译的源码。业务模块按需添加，恢复库文件不等于启用对应外设。
