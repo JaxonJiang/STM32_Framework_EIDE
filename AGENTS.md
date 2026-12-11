@@ -29,3 +29,5 @@
 - BSP等集中初始化入口即使当前只有一个模块，也保持多模块书写方式：逐项调用并分别保存bool结果，最后统一汇总返回；不简写成直接return某个模块的初始化调用，不添加未实现模块占位调用。
 - App_Init保持App_Context_Init、App_System_Init、App_Bsp_Init、App_Services_Init、App_Tasks_Init分组。即使当前只有LED，也不把阶段实现全部展开到App_Init里；各组只调用已实现模块，不恢复已删除功能。依赖阶段失败立即返回，避免使用未就绪资源。
 - 官方CMSIS/SPL保持完整库文件，不因当前仅使用LED而删除未使用的官方驱动；只控制各目标参与编译的源码。业务模块按需添加，恢复库文件不等于启用对应外设。
+- C/H使用Microsoft C/C++的clang-format，其他语言沿用原有格式化器；连续宏定义按最长宏名自动对齐宏值，可跨独立注释，空行划分对齐组。连续代码的行尾注释统一起点，与代码至少间隔4个空格；board_config.h宏区按组统一宏值起点，最长宏名后留8个空格，连续行尾注释对齐且至少间隔4个空格；该区域用clang-format off/on保留手工排版。保留自动文件头和宏值。
+- 官方Platform/CMSIS与Platform/SPL目录禁用clang-format，并在VSCode设为只读；不得为整理格式修改官方源码。只读属于编辑器保护，不能代替磁盘权限或阻止外部工具。项目自有BSP、App等代码继续正常格式化。

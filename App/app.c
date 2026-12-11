@@ -3,7 +3,7 @@
  * @Author         : Jaxon Jiang
  * @Date           : 2026-12-02
  * @LastEditors    : Jaxon Jiang
- * @LastEditTime   : 2026-12-02
+ * @LastEditTime   : 2026-12-11 14:55:54
  * @Description    : 应用初始化分组与启动顺序
  **************************************************************************/
 #include "app.h"
@@ -83,21 +83,21 @@ bool App_Init(void)
     bool bsp_ok;
     bool tasks_ok;
 
-    App_Context_Init();                  /* 软件上下文 */
-    system_ok = App_System_Init();       /* 时钟与时基 */
+    App_Context_Init();            /* 软件上下文 */
+    system_ok = App_System_Init(); /* 时钟与时基 */
     if (!system_ok)
     {
         return false;
     }
 
-    bsp_ok = App_Bsp_Init();             /* 板级硬件 */
+    bsp_ok = App_Bsp_Init(); /* 板级硬件 */
     if (!bsp_ok)
     {
         return false;
     }
 
-    App_Services_Init();                 /* 功能服务 */
-    tasks_ok = App_Tasks_Init();          /* 周期任务 */
+    App_Services_Init();         /* 功能服务 */
+    tasks_ok = App_Tasks_Init(); /* 周期任务 */
 
     return system_ok && bsp_ok && tasks_ok;
 }

@@ -56,3 +56,9 @@ App_Init保留软件上下文、系统基础、BSP、服务、任务五个初始
 IRQHandler 只定义一次，Core 入口转发到拥有外设的驱动。ISR 不解析产品协议、不打印。共享数据使用明确临界区或已证明的无锁规则，volatile 不替代同步。临界区必须恢复原 PRIMASK。
 
 编译器适配只在 Platform；优先使用 CMSIS intrinsic，避免业务内联汇编。不得修改 ST/Arm 官方源码。新增依赖必须有实际用途和来源、版本、许可证。
+
+## 格式化与宏对齐
+
+C/H在工作区中指定ms-vscode.cpptools格式化，保存时从工程根目录.clang-format读取规则。连续宏定义使用AlignConsecutiveMacros: AcrossComments，宏值从组内最长宏名后统一起点，可跨独立注释，空行划分对齐组。连续代码的行尾注释使用AlignTrailingComments统一起点，与代码至少间隔4个空格，空行结束注释对齐组。board_config.h宏区使用clang-format off/on保留加宽的排版。按组将宏值对齐到最长宏名后8个空格，连续行尾注释左对齐且至少间隔4个空格。新增或加长宏名时手工调整；不修改自动文件头或宏值。
+
+官方Platform/CMSIS与Platform/SPL目录使用局部.clang-format（DisableFormat: true、SortIncludes: Never）保持原样，根目录.clang-format-ignore同时排除这两个目录的命令行格式化。VSCode的files.readonlyInclude对两个目录启用编辑器只读。不会修改文件系统权限，也不能阻止外部工具或明确解除只读后的修改；修改官方库前应先确认必要性。自有代码继续使用根目录排版规则。
